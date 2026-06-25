@@ -1,0 +1,82 @@
+# ==========================================
+# OS
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+
+# ==========================================
+# IDE
+# ==========================================
+.idea/
+.vscode/
+
+# Eclipse / STS
+.metadata/
+.project
+.classpath
+.settings/
+.springBeans
+.factorypath
+.apt_generated/
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+
+# ==========================================
+# Docs (PPT, Excel 등 산출물 제외)
+# ==========================================
+# docs/
+# *.pptx
+# *.xlsx
+# *.docx
+# *.pdf
+
+# ==========================================
+# FE (React/Vue/Node)
+# ==========================================
+FE/node_modules/
+FE/build/
+FE/dist/
+FE/.next/
+FE/out/
+FE/.nuxt/
+
+# env
+FE/.env
+FE/.env.local
+FE/.env.development.local
+FE/.env.production.local
+
+# ==========================================
+# Backend AI (Python)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 하위 폴더 어디서든 잡히도록 수정
+**/__pycache__/
+**/*.pyc
+
+# venv
+BE/venv/
+BE/.venv/
+BE/env/
+
+# Python env
+BE/.env
+BE/.env.local
+
+# Jupyter
+BE/.ipynb_checkpoints/
+
+# dataset
+BE/dataset/
+
